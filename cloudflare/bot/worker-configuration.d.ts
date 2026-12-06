@@ -1,0 +1,41 @@
+// 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+// Generated layout; run `bun run cf-typegen` in cloudflare/bot to refresh from wrangler.jsonc.
+interface Env {
+  JEV_BOT: DurableObjectNamespace;
+  MODEL: string;
+  HL_TESTNET: string;
+  HL_COINS: string;
+  TICK_MS: string;
+  PRICE_MS: string;
+  PORT: string;
+  DRY_RUN?: string;
+  JEV_PROVIDER?: string;
+  JEV_MODEL_ID?: string;
+  QUOTE_USD?: string;
+  QUOTE_INSIDE_TICKS?: string;
+  CLOSE_SLIPPAGE_BPS?: string;
+  BANKROLL_USD?: string;
+  HORIZON_BLOCKS?: string;
+  PRIVATE_KEY?: string;
+  TYPESAFE_API_KEY?: string;
+  AI_GATEWAY_API_KEY?: string;
+  WALLETS_JSON?: string;
+  RESTORATION_MODE?: string;
+  EXECUTION_ENABLED?: string;
+  EXECUTION_PROVIDER?: string;
+  A2M_BASE_URL?: string;
+  A2M_AGENT_TOKEN?: string;
+  A2M_TOKENS_JSON?: string;
+  A2M_WATCH_ADDRESS?: string;
+  A2M_ORDER_COOLDOWN_MS?: string;
+  A2M_POLL_ATTEMPTS?: string;
+  READ_ONLY_WALLETS_JSON?: string;
+  HISTORY_DATA_DIR?: string;
+  HISTORY_R2_BUCKET?: string;
+  HISTORY_AUTO_LOAD_R2_KEY?: string;
+  HISTORY_PERSIST_R2_KEY?: string;
+  HISTORY_IMPORT_SECRET?: string;
+  R2_S3_ENDPOINT?: string;
+  R2_ACCESS_KEY_ID?: string;
+  R2_SECRET_ACCESS_KEY?: string;
+}
